@@ -92,7 +92,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({
     } catch (error) {
       const code = error instanceof Error ? error.message : '';
       setSubmitError(['CALENDAR_NOT_CONFIGURED', 'CALENDAR_AUTH_FAILED', 'CALENDAR_WRONG_ACCOUNT'].includes(code)
-        ? (lang === 'es' ? 'La agenda todavía no está conectada. Contacta con alpha.digital.ia@gmail.com para reservar.' : 'Calendar is not connected yet. Contact alpha.digital.ia@gmail.com to book.')
+        ? (lang === 'es' ? 'La agenda todavía no está conectada. Contacta con mahadev.transformation@gmail.com para reservar.' : 'Calendar is not connected yet. Contact mahadev.transformation@gmail.com to book.')
         : code === 'SLOT_UNAVAILABLE'
           ? (lang === 'es' ? 'Ese horario está ocupado. Selecciona otro.' : 'This time is already booked. Choose another slot.')
           : (lang === 'es' ? 'No se pudo confirmar el envío. Reintenta con los mismos datos; no se duplicará la invitación.' : 'Could not confirm delivery. Retry with the same details; the invitation will not be duplicated.'));
